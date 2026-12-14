@@ -62,7 +62,7 @@
 
 ```yaml
 版权所有©2024 梦云OpenSource 团队保留所有权利。
-由核心开发成员 奶元清~萌小狸（nyqmxl） 进行维护。
+由核心开发成员 奶元清宝宝（nyqbb） 进行维护。
 ```
 
-开源地址：[Github](https://github.com/nyqmxl/Android_Automated_Management)
+开源地址：[Github](https://github.com/nyqbb/Android_Automated_Management)
